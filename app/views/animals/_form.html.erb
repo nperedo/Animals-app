@@ -1,0 +1,16 @@
+<%= form_with model: @animal do |form| %>
+  <p>
+    <%= form.label :animal %><br>
+    <%= form.text_field :animal %><br>
+  </p> 
+  <p>
+    <%= form.label :classification %><br>
+    <%= form.text_field :classification%><br>
+  </p> 
+  <p>
+    <%= form.label :description %><br>
+    <%= form.text_area :description %><br>
+  </p> 
+   
+  <%= form.submit %>
+<% end %>

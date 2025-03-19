@@ -1,0 +1,12 @@
+<h1>Animals</h1>
+<%= link_to 'Add Animal', new_animal_path %>
+<% if @animals.any? %>
+  <% @animals.each do |animal| %>
+    <div class="animal">
+      <h2><%= link_to animal[:animal], animal_path(animal[:id]) %></h2>
+    </div>
+  <% end %>
+<% else %>
+  <p>No animals available.</p>
+<% end %>
+
